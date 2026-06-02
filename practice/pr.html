@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Timetable</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding: 20px;
+}
+
+.container{
+    width:1100px;
+    border:12px solid #c73b2f;
+    background:white;
+    padding:10px;
+    margin-top: 20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+}
+
+th{
+    background:#102743;
+    color:white;
+    padding:15px;
+    font-size:14px;
+}
+
+.time{
+    background:#102743;
+    color:white;
+    width:90px;
+    text-align:center;
+    font-size:14px;
+}
+
+td{
+    height:80px;
+    border:1px solid #eee;
+    text-align:center;
+    vertical-align:middle;
+    position:relative;
+}
+
+.box{
+    color:white;
+    padding:20px 10px;
+    border-radius:4px;
+    font-size:18px;
+}
+
+/* Colors */
+.blue{background:#1da1f2;}
+.purple{background:#7e57c2;}
+.green{background:#26a65b;}
+.darkblue{background:#1f4e79;}
+.red{background:#d96b5f;}
+.orange{background:#d89a2b;}
+.cyan{background:#3cc7e8;}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<table>
+
+<tr>
+    <th></th>
+    <th>MONDAY</th>
+    <th>TUESDAY</th>
+    <th>WEDNESDAY</th>
+    <th>THURSDAY</th>
+    <th>FRIDAY</th>
+</tr>
+
+<tr>
+    <td class="time">9:00</td>
+    <td><div class="box blue">CS435 [GH1]</div></td>
+    <td><div class="box purple">CS426 [CS1]</div></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">10:00</td>
+    <td></td>
+    <td><div class="box blue">CS335 [Lab]</div></td>
+    <td><div class="box green">MD352 [Kar05]</div></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">11:00</td>
+    <td></td>
+    <td><div class="box cyan">CS335 [Lab]</div></td>
+    <td><div class="box green">MD352 [Kar05]</div></td>
+    <td><div class="box orange">CS240 [CH]</div></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">12:00</td>
+    <td></td>
+    <td><div class="box darkblue">MD303 [CS2]</div></td>
+    <td><div class="box red">MD313 [Hontas]</div></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">14:00</td>
+    <td></td>
+    <td></td>
+    <td><div class="box purple">CS426 [CS2]</div></td>
+    <td><div class="box orange">CS240 [TH]</div></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">15:00</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><div class="box orange">CS240 [Lab]</div></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">16:00</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><div class="box orange">CS240 [Lab]</div></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td class="time">17:00</td>
+    <td><div class="box cyan">CS351 [Tech]</div></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+</table>
+</div>
+
+</body>
+</html>
